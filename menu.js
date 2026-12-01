@@ -27,7 +27,7 @@
 :host{all:initial}\
 *{box-sizing:border-box}\
 .top{padding:max(env(safe-area-inset-top),24px) 0 24px;background:linear-gradient(180deg,rgba(24,14,24,.94),rgba(11,11,12,.9));border-bottom:1px solid rgba(242,102,143,.22);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}\
-.in{max-width:1180px;margin:0 auto;padding:0 28px;height:150px;display:flex;align-items:center;justify-content:space-between}\
+.in{width:100%;max-width:none;margin:0;padding:0 28px;height:150px;display:flex;align-items:center;justify-content:space-between}\
 .in a.lg{display:block;line-height:0}\
 .logo{height:140px;width:auto;display:block;filter:drop-shadow(0 4px 18px rgba(242,102,143,.35))}\
 .burger{width:96px;height:96px;border-radius:50%;border:0;background:#EBBA4D;box-shadow:0 0 0 5px rgba(235,186,77,.25);cursor:pointer;display:grid;place-content:center;gap:8px}\
