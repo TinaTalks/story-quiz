@@ -26,13 +26,13 @@
 @import url("https://fonts.googleapis.com/css2?family=Allura&family=Playfair+Display:wght@400&family=Inter:wght@400&display=swap");\
 :host{all:initial}\
 *{box-sizing:border-box}\
-.top{padding:max(env(safe-area-inset-top),18px) 0 18px;background:linear-gradient(180deg,rgba(24,14,24,.94),rgba(11,11,12,.9));border-bottom:1px solid rgba(242,102,143,.22);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}\
-.in{max-width:1180px;margin:0 auto;padding:0 28px;height:112px;display:flex;align-items:center;justify-content:space-between}\
+.top{padding:max(env(safe-area-inset-top),24px) 0 24px;background:linear-gradient(180deg,rgba(24,14,24,.94),rgba(11,11,12,.9));border-bottom:1px solid rgba(242,102,143,.22);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}\
+.in{max-width:1180px;margin:0 auto;padding:0 28px;height:150px;display:flex;align-items:center;justify-content:space-between}\
 .in a.lg{display:block;line-height:0}\
-.logo{height:104px;width:auto;display:block;filter:drop-shadow(0 4px 18px rgba(242,102,143,.35))}\
-.burger{width:74px;height:74px;border-radius:50%;border:3px solid rgba(235,186,77,.7);background:rgba(235,186,77,.08);cursor:pointer;display:grid;place-content:center;gap:8px}\
-.burger:hover{border-color:#F2668F;background:rgba(242,102,143,.12)}\
-.burger i{display:block;width:34px;height:4px;border-radius:3px;background:#EBBA4D}\
+.logo{height:140px;width:auto;display:block;filter:drop-shadow(0 4px 18px rgba(242,102,143,.35))}\
+.burger{width:96px;height:96px;border-radius:50%;border:0;background:#EBBA4D;box-shadow:0 0 0 5px rgba(235,186,77,.25);cursor:pointer;display:grid;place-content:center;gap:8px}\
+.burger:hover{background:#F2668F}\
+.burger i{display:block;width:44px;height:6px;border-radius:4px;background:#0a0a0a}\
 .veil{position:fixed;inset:0;background:rgba(0,0,0,.6);opacity:0;pointer-events:none;transition:opacity .25s}\
 .menu{position:fixed;top:0;right:0;bottom:0;width:min(400px,100vw);background:#101012;border-left:1px solid rgba(244,241,233,.14);transform:translateX(100%);visibility:hidden;transition:transform .3s,visibility 0s .3s;padding:28px 34px;display:flex;flex-direction:column;overflow:auto}\
 .open .menu{transform:none;visibility:visible;transition:transform .3s,visibility 0s}\
@@ -43,7 +43,7 @@ nav a{display:block;text-align:left;border-bottom:1px solid rgba(244,241,233,.14
 nav a:hover{color:#EBBA4D}\
 nav span{display:block;margin-top:4px;font:400 13px Inter,sans-serif;color:#9a968f}\
 .sg{margin-top:auto;padding-top:30px;font:400 34px Allura,cursive;color:#EBBA4D}\
-@media(max-width:520px){.in{height:96px;padding:0 18px}.logo{height:88px}.burger{width:68px;height:68px}.burger i{width:30px}}\
+@media(max-width:520px){.in{height:116px;padding:0 16px}.logo{height:92px}.burger{width:80px;height:80px}.burger i{width:36px;height:5px}}\
 </style>\
 <div class="wrap">\
 <header class="top"><div class="in"><a class="lg" href="https://www.tinatalks.uk" aria-label="Tina Talks, home"><img class="logo" alt="Tina Talks" src="'+BASE+'/logo.png"></a>\
