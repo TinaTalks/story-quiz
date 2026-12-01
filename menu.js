@@ -9,7 +9,7 @@
   var BASE='https://quiz.tinatalks.uk';
   var ITEMS=[
     {t:'Home',s:'Back to the start',h:'https://www.tinatalks.uk',n:0},
-    {t:'About Tina',s:'Who is behind this',h:'https://www.tinatalks.uk/about-tina',n:0},
+    {t:'About Tina',s:'Who is behind this',h:'https://about.tinatalks.uk/',n:0},
     {t:'Five Good Years',s:'The book where this began',h:'https://www.fivegoodyears.com',n:1},
     {t:'The Thirties Guide',s:'For the woman in her thirties',h:BASE+'/the-thirties-guide.pdf',n:1},
     {t:'Take the quiz',s:'Your Story Quiz',h:BASE,n:1}
